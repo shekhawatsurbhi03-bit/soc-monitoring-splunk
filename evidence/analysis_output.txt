@@ -1,0 +1,22 @@
+SYNTHETIC AUTHENTICATION TRIAGE | Offline training exercise
+Events: 18
+Outcomes: {'failure': 9, 'success': 9}
+Unique accounts: 4
+Window: 2026-11-20T09:00:00Z to 2026-11-20T09:25:00Z
+
+Source summary (failures / successes / distinct failed accounts)
+192.0.2.11: 0 / 3 / 0
+192.0.2.12: 0 / 2 / 0
+192.0.2.13: 2 / 2 / 1
+192.0.2.14: 1 / 1 / 1
+198.51.100.23: 6 / 1 / 3
+  Multi-account failure cluster; review chronology and surrounding context.
+  Success after prior same-account failure: alex at 2026-11-20T09:16:00Z (180s after last failure).
+  Events:
+    2026-11-20T09:10:00Z alex failure
+    2026-11-20T09:11:00Z brook failure
+    2026-11-20T09:12:00Z casey failure
+    2026-11-20T09:13:00Z alex failure
+    2026-11-20T09:14:00Z brook failure
+    2026-11-20T09:15:00Z casey failure
+    2026-11-20T09:16:00Z alex success
